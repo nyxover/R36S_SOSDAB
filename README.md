@@ -131,3 +131,7 @@ Ce projet est fourni tel quel, sans garantie. Utilisez-le à vos risques et pér
 **Auteur** : [nyxover](https://github.com/nyxover)  
 **Date** : Novembre 2026  
 **Version** : 1.1 — R36S V12 2023-08-18 2445
+
+## Soutien
+
+☕ Soutenir le projet : https://ko-fi.com/nyxover
